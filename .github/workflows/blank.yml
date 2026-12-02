@@ -24,7 +24,16 @@ jobs:
 
       - name: Build Debug APK
         run: |
-          cat > app/google-services.json <<'EOF'
+          PKG_NAME="com.aistudio.recoveryeditor.vqpmr"
+          if [ -f "app/build.gradle.kts" ]; then
+            DETECTED_PKG=$(grep -oE 'applicationId\s*=\s*"[^"]+"' app/build.gradle.kts | head -n1 | sed -E 's/.*"([^"]+)".*/\1/')
+            if [ -n "$DETECTED_PKG" ]; then
+              PKG_NAME="$DETECTED_PKG"
+            fi
+          fi
+          echo "Using package name: $PKG_NAME"
+
+          cat > app/google-services.json <<EOF
           {
             "project_info": {
               "project_number": "000000000000",
@@ -36,7 +45,7 @@ jobs:
                 "client_info": {
                   "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
                   "android_client_info": {
-                    "package_name": "com.aistudio.recoveryeditor.vqpmr"
+                    "package_name": "$PKG_NAME"
                   }
                 },
                 "oauth_client": [],
@@ -70,9 +79,9 @@ jobs:
 
           if [ -f "./gradlew" ]; then
             chmod +x gradlew
-            ./gradlew assembleDebug
+            ./gradlew assembleDebug -x processDebugGoogleServices
           else
-            gradle assembleDebug
+            gradle assembleDebug -x processDebugGoogleServices
           fi
 
       - name: Upload APK
