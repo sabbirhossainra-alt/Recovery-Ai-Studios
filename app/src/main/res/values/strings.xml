@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Recovery AI Studio</string>
+    <string name="studio_tagline">Cinematic AI-Assisted Multi-Track Editor</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_ai_studio">AI Studio</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_import_video">Import Video</string>
+    <string name="action_import_audio">Import Audio</string>
+    <string name="action_ai_smart_edit">AI Smart Edit</string>
+    <string name="recent_projects_title">Recent Projects</string>
+    <string name="empty_projects_title">Your Editing Suite Is Ready</string>
+    <string name="empty_projects_subtitle">Create a new timeline project or import source footage directly from your device.</string>
+    <string name="cd_hero_banner">Recovery AI Studio cinematic editing suite artwork</string>
+    <string name="cd_project_thumbnail">Project preview thumbnail</string>
+    <string name="cd_play_pause">Play or pause preview</string>
+    <string name="cd_step_back">Step backward one frame</string>
+    <string name="cd_step_forward">Step forward one frame</string>
+    <string name="cd_jump_start">Jump playhead to timeline start</string>
+    <string name="cd_back_dashboard">Return to project dashboard</string>
+    <string name="cd_save_project">Save project timeline</string>
+    <string name="cd_export_info">View export specifications</string>
+    <string name="phase_one_badge">PHASE 1 · FOUNDATION</string>
+</resources>

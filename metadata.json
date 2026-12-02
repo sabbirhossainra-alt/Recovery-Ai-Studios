@@ -1,0 +1,6 @@
+{
+  "name": "Recovery AI Studio",
+  "description": "Professional native Android AI-assisted multi-track video editor with Media3 preview, interactive timeline, and local project management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
